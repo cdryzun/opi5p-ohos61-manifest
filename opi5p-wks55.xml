@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="opc" fetch="https://gitcode.com/ohos-porting-communities/"/>
+  <remote name="github_opi5p" fetch="https://github.com/cdryzun/"/>
+
+  <!-- Unmodified OPC overlay repos pinned to exact verified upstream commits -->
+  <remove-project name="hiviewdfx_faultloggerd" path="base/hiviewdfx/faultloggerd"/>
+  <remove-project name="startup_init" path="base/startup/init"/>
+  <remove-project name="powermgr_power_manager" path="base/powermgr/power_manager"/>
+  <remove-project name="developtools_integration_verification" path="developtools/integration_verification"/>
+  <remove-project name="developtools_profiler" path="developtools/profiler"/>
+  <remove-project name="filemanagement_storage_service" path="foundation/filemanagement/storage_service"/>
+  <remove-project name="graphic_graphic_2d" path="foundation/graphic/graphic_2d"/>
+  <remove-project name="graphic_graphic_3d" path="foundation/graphic/graphic_3d"/>
+  <remove-project name="communication_netstack" path="foundation/communication/netstack"/>
+  <remove-project name="arkui_napi" path="foundation/arkui/napi"/>
+  <remove-project name="arkui_ace_engine" path="foundation/arkui/ace_engine"/>
+  <remove-project name="third_party_lzma" path="third_party/lzma"/>
+  <remove-project name="third_party_mindspore" path="third_party/mindspore"/>
+  <remove-project name="third_party_libdrm" path="third_party/libdrm"/>
+  <remove-project name="drivers_hdf_core" path="drivers/hdf_core"/>
+  <project name="hiviewdfx_faultloggerd" path="base/hiviewdfx/faultloggerd" remote="opc" revision="490bce73906e934571a3d5c557fb8e06ce4c9179" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="startup_init" path="base/startup/init" remote="opc" revision="0aaac6f15b644ac8c9c09a50a9e19dae208b8c79" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="powermgr_power_manager" path="base/powermgr/power_manager" remote="opc" revision="1c9e19a3a0cb3a835be330fe0d71e57c0835d9ce" groups="default,ohos:standard,ohos:system"/>
+  <project name="developtools_integration_verification" path="developtools/integration_verification" remote="opc" revision="971c7c611d5075648badfed5885d2cfc5e794bef" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="developtools_profiler" path="developtools/profiler" remote="opc" revision="fec4bc7ac904b01f82c92d623c46bd708b18230f" groups="default,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="filemanagement_storage_service" path="foundation/filemanagement/storage_service" remote="opc" revision="e5592b6ffaed6782a0791357acc0d2d8b33a39d7" groups="default,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="graphic_graphic_2d" path="foundation/graphic/graphic_2d" remote="opc" revision="f3e77d979d23eb7df5542718941a5b2ec900af51" groups="default,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="graphic_graphic_3d" path="foundation/graphic/graphic_3d" remote="opc" revision="6b9328e1348fabc0e41ec5dc38068998af0a2fcd" groups="default,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="communication_netstack" path="foundation/communication/netstack" remote="opc" revision="87f4d4e08f8b3a20d54bfaa1e95953af40064d3e" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system"/>
+  <project name="arkui_napi" path="foundation/arkui/napi" remote="opc" revision="5f39e276405edf89cb157a3ec1865b59bc3cb74b" groups="default,ohos:standard,ohos:system"/>
+  <project name="arkui_ace_engine" path="foundation/arkui/ace_engine" remote="opc" revision="76d4a91d204aff0a40239b8cc7bff77d15c18993" groups="default,ohos:small,ohos:standard,ohos:system"/>
+  <project name="third_party_lzma" path="third_party/lzma" remote="opc" revision="982f907f645d0700112abf43f7afbdfa7bc69f48" groups="default,ohos:mini,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="third_party_mindspore" path="third_party/mindspore" remote="opc" revision="97d3c9d65d7f07af22b2aab181535a280968ab4c" groups="default,ohos:standard,ohos:system" clone-depth="1">
+    <linkfile dest="foundation/ai/mindspore" src="."/>
+  </project>
+  <project name="drivers_hdf_core" path="drivers/hdf_core" remote="opc" revision="14766349088486d3a6ab8e8e1e9421dcba90ab27" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset"/>
+  <project name="third_party_libdrm" path="third_party/libdrm" remote="opc" revision="9f9b513dbf5ad8fb289e97b05ab1fe9f85f979ef" groups="default,ohos:standard,ohos:system,ohos:chipset"/>
+
+  <!-- Orange Pi 5 Plus (WKS55FHD001) modified repos hosted on GitHub -->
+  <remove-project name="arkcompiler_runtime_core" path="arkcompiler/runtime_core"/>
+  <remove-project name="build" path="build"/>
+  <remove-project name="window_window_manager" path="foundation/window/window_manager"/>
+  <remove-project name="applications_launcher" path="applications/standard/launcher"/>
+  <project name="opi5p-ohos61-arkcompiler_runtime_core" path="arkcompiler/runtime_core" remote="github_opi5p" revision="1efa359464a5605dd0457b769e31346838bfe45e" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-build" path="build" remote="github_opi5p" revision="74fc43bf41b380b220055cceb15391442e60b5bd" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset">
+    <linkfile src="build_scripts/build.sh" dest="build.sh"/>
+    <linkfile src="core/gn/dotfile.gn" dest=".gn"/>
+    <linkfile src="build_scripts/build.py" dest="build.py"/>
+  </project>
+  <project name="opi5p-ohos61-window_window_manager" path="foundation/window/window_manager" remote="github_opi5p" revision="1b86e7917969eac9ead0b580de7623788fbb14e3" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-applications_launcher" path="applications/standard/launcher" remote="github_opi5p" revision="02e068f386f030eb95edb4604e9edbdf669d2b23" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-vendor_opc" path="vendor/opc" remote="github_opi5p" revision="10ba294e121955900dd4a80c503654aa0a320e4f" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <project name="opi5p-ohos61-device_board_opc" path="device/board/opc" remote="github_opi5p" revision="7ecc9fe4332b4285361c8849a6d475d90173777f" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <project name="opi5p-ohos61-device_soc_opc" path="device/soc/opc" remote="github_opi5p" revision="90f02e3089183129d00ee35a588c0e5a4eb85f1c" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <!-- Optional upstream Wi-Fi scan SIGSEGV fix (2-line change in foundation/communication/wifi,
+       commit ecfe454d4354146afd4b66d932db1e4d9e810203) is shipped in opi5p-ohos61-patches-v6.1lts-r1.tar.gz;
+       if opi5p-ohos61-communication_wifi repo is added, pin it here. -->
+</manifest>
