@@ -53,7 +53,6 @@
   <project name="opi5p-ohos61-vendor_opc" path="vendor/opc" remote="github_opi5p" revision="2efafecf1507c4d346f93ffdf8343d9ed3e5ed10" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
   <project name="opi5p-ohos61-device_board_opc" path="device/board/opc" remote="github_opi5p" revision="0495a8b2daea0161c85c44001fec099cae23f4aa" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
   <project name="opi5p-ohos61-device_soc_opc" path="device/soc/opc" remote="github_opi5p" revision="0ac3e8a942ff68239c20bd1f01448af9b1df9ae2" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
-  <!-- Optional upstream Wi-Fi scan SIGSEGV fix (2-line change in foundation/communication/wifi,
-       commit ecfe454d4354146afd4b66d932db1e4d9e810203) is shipped in opi5p-ohos61-patches-v6.1lts-r1.tar.gz;
-       if opi5p-ohos61-communication_wifi repo is added, pin it here. -->
+  <!-- Required upstream Wi-Fi scan SIGSEGV fix (2-line change in foundation/communication/wifi):
+       apply foundation_communication_wifi.patch from opi5p-ohos61-patches-v6.1lts-r1.tar.gz (see README.md). -->
 </manifest>

@@ -54,6 +54,6 @@ Note on `--deps-guard=false`: Upstream `third_party/cangjie_runtime:libcangjie-d
 
 ## Prebuilt Firmware
 
-Prebuilt clean-flash `update.img` (`7z` compressed to `725 MiB`, unpacks to `3.8 GiB` / `4,086,315,594` bytes), `SHA256SUMS.txt`, and `opi5p-ohos61-patches-v6.1lts-r1.tar.gz` are published at:
+Prebuilt clean-flash `update.img` (`7z` compressed to `724 MiB`, unpacks to `3.8 GiB` / `4,086,315,594` bytes), `SHA256SUMS.txt`, and `opi5p-ohos61-patches-v6.1lts-r1.tar.gz` are published at:
 
 - https://github.com/cdryzun/opi5plus-openharmony-wks55/releases/tag/v6.1lts-wks55-r1
