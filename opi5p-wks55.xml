@@ -42,17 +42,17 @@
   <remove-project name="build" path="build"/>
   <remove-project name="window_window_manager" path="foundation/window/window_manager"/>
   <remove-project name="applications_launcher" path="applications/standard/launcher"/>
-  <project name="opi5p-ohos61-arkcompiler_runtime_core" path="arkcompiler/runtime_core" remote="github_opi5p" revision="1efa359464a5605dd0457b769e31346838bfe45e" groups="default,ohos:standard,ohos:system"/>
-  <project name="opi5p-ohos61-build" path="build" remote="github_opi5p" revision="74fc43bf41b380b220055cceb15391442e60b5bd" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset">
+  <project name="opi5p-ohos61-arkcompiler_runtime_core" path="arkcompiler/runtime_core" remote="github_opi5p" revision="bc81b7a3c0cec619adea758b3edc355723c1ad1a" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-build" path="build" remote="github_opi5p" revision="d9c949f6340e38dc2e14b1ac46b7264b6862bfd4" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system,ohos:chipset">
     <linkfile src="build_scripts/build.sh" dest="build.sh"/>
     <linkfile src="core/gn/dotfile.gn" dest=".gn"/>
     <linkfile src="build_scripts/build.py" dest="build.py"/>
   </project>
-  <project name="opi5p-ohos61-window_window_manager" path="foundation/window/window_manager" remote="github_opi5p" revision="3c178a1bdf20ff393ca7f9a15f9712ebc1be6a8a" groups="default,ohos:standard,ohos:system"/>
-  <project name="opi5p-ohos61-applications_launcher" path="applications/standard/launcher" remote="github_opi5p" revision="02e068f386f030eb95edb4604e9edbdf669d2b23" groups="default,ohos:standard,ohos:system"/>
-  <project name="opi5p-ohos61-vendor_opc" path="vendor/opc" remote="github_opi5p" revision="ecf2cdfce2565f863c87e8e398dc4513e3105015" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
-  <project name="opi5p-ohos61-device_board_opc" path="device/board/opc" remote="github_opi5p" revision="c7d17c82ade5031727cd7be6999f3c51a6262037" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
-  <project name="opi5p-ohos61-device_soc_opc" path="device/soc/opc" remote="github_opi5p" revision="f2922de778eb6bc0e1e2450bb34d04dcf971f661" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <project name="opi5p-ohos61-window_window_manager" path="foundation/window/window_manager" remote="github_opi5p" revision="67b6536ac061718e32cd1717e83292b21ae52c3a" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-applications_launcher" path="applications/standard/launcher" remote="github_opi5p" revision="864559f5e443f41132dd793470201cdf87391f03" groups="default,ohos:standard,ohos:system"/>
+  <project name="opi5p-ohos61-vendor_opc" path="vendor/opc" remote="github_opi5p" revision="2efafecf1507c4d346f93ffdf8343d9ed3e5ed10" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <project name="opi5p-ohos61-device_board_opc" path="device/board/opc" remote="github_opi5p" revision="0495a8b2daea0161c85c44001fec099cae23f4aa" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
+  <project name="opi5p-ohos61-device_soc_opc" path="device/soc/opc" remote="github_opi5p" revision="0ac3e8a942ff68239c20bd1f01448af9b1df9ae2" groups="default,ohos:mini,ohos:small,ohos:standard,ohos:chipset"/>
   <!-- Optional upstream Wi-Fi scan SIGSEGV fix (2-line change in foundation/communication/wifi,
        commit ecfe454d4354146afd4b66d932db1e4d9e810203) is shipped in opi5p-ohos61-patches-v6.1lts-r1.tar.gz;
        if opi5p-ohos61-communication_wifi repo is added, pin it here. -->
